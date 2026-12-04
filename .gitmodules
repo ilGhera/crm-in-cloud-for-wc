@@ -3,5 +3,5 @@
 	url = https://github.com/woocommerce/action-scheduler.git
 [submodule "includes/wc-checkout-fields"]
 	path = includes/wc-checkout-fields
-	url = git@bitbucket.org:ilGhera/wc-checkout-fields.git
+	url = git@bitbucket.org:ilghera-wp-plugins/wc-checkout-fields.git
 
