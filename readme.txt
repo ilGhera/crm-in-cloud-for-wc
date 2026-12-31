@@ -1,8 +1,8 @@
 === CRM in Cloud for WooCommerce ===
 Contributors: ghera74
 Tags: CRM in Cloud, TeamSystem, Danea Easyfatt, Fatture in Cloud, sincronizzazione
-Version: 1.2.15
-Stable tag: 1.2.15
+Version: 1.2.16
+Stable tag: 1.2.16
 Requires at least: 5.0
 Tested up to: 7.2
 WC tested up to: 11.4.2
@@ -73,6 +73,12 @@ This plugin sends data to an external service, like the products bought by the u
 
 
 == Changelog ==
+
+= 1.2.16 =
+Release Date: 31 December 2026
+
+* Compatibility: WooCommerce 11.4.2
+
 
 = 1.2.15 =
 Release Date: 24 December 2026
